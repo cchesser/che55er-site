@@ -14,6 +14,19 @@
         <p class="reading-description">{{ . }}</p>
       {{ end }}
       <p class="reading-meta">{{ $bookCount }} books across {{ len $years }} years</p>
+      <div class="reading-tools">
+        <div class="reading-filters" role="group" aria-label="Filter books">
+          <button type="button" class="is-active" data-reading-filter="all" aria-pressed="true">All books</button>
+          <button type="button" data-reading-filter="favorite" aria-pressed="false">
+            <span class="reading-favorite">{{ partial "icon" "star" }}</span>
+            Favorites
+          </button>
+          <button type="button" data-reading-filter="youth" aria-pressed="false">
+            <span class="reading-youth" aria-hidden="true">Y</span>
+            Youth
+          </button>
+        </div>
+      </div>
     </header>
 
     <nav class="reading-years" aria-label="Reading years">
@@ -59,8 +72,16 @@
                 {{ with $book.goodreads_id }}
                   {{ $goodreadsURL = printf "https://www.goodreads.com/book/show/%d" . }}
                 {{ end }}
+                {{ $storygraphURL := "" }}
+                {{ with $book.storygraph_id }}
+                  {{ $storygraphURL = printf "https://app.thestorygraph.com/books/%s" . }}
+                {{ end }}
+                {{ $hardcoverURL := "" }}
+                {{ with $book.hardcover_id }}
+                  {{ $hardcoverURL = printf "https://hardcover.app/books/%s" . }}
+                {{ end }}
 
-                <button type="button" class="reading-book" aria-haspopup="dialog" aria-label="View details for {{ $book.title }} by {{ $book.author }}">
+                <button type="button" class="reading-book" data-reading-book="{{ $book.isbn }}" data-favorite="{{ $book.favorite | default false }}" data-youth="{{ $book.youth | default false }}" aria-haspopup="dialog" aria-label="View details for {{ $book.title }} by {{ $book.author }}">
                   <div class="reading-cover">
                     {{ with $localCover }}
                       <img src="{{ .RelPermalink }}" alt="Cover of {{ $book.title }}" loading="lazy" class="nozoom" onerror="this.hidden=true;this.parentElement.classList.add('reading-cover--missing');" />
@@ -68,9 +89,10 @@
                       <span class="reading-cover-fallback reading-cover--missing" aria-hidden="true">{{ $book.title }}</span>
                     {{ end }}
                     <span class="reading-cover-fallback" aria-hidden="true">{{ $book.title }}</span>
-                    {{ if $book.favorite }}
-                      <span class="reading-favorite" title="A favorite" aria-label="Favorite book">
-                        {{ partial "icon" "star" }}
+                    {{ if or $book.favorite $book.youth }}
+                      <span class="reading-badges">
+                        {{ if $book.favorite }}<span class="reading-favorite" title="A favorite" aria-label="Favorite book">{{ partial "icon" "star" }}</span>{{ end }}
+                        {{ if $book.youth }}<span class="reading-youth" title="For youth" aria-label="Youth book">Y</span>{{ end }}
                       </span>
                     {{ end }}
                   </div>
@@ -88,20 +110,31 @@
                           {{ else }}
                             <span class="reading-cover-fallback reading-cover--missing" aria-hidden="true">{{ $book.title }}</span>
                           {{ end }}
-                          {{ if $book.favorite }}
-                            <span class="reading-favorite" title="A favorite" aria-label="Favorite book">
-                              {{ partial "icon" "star" }}
+                          {{ if or $book.favorite $book.youth }}
+                            <span class="reading-badges">
+                              {{ if $book.favorite }}<span class="reading-favorite" title="A favorite" aria-label="Favorite book">{{ partial "icon" "star" }}</span>{{ end }}
+                              {{ if $book.youth }}<span class="reading-youth" title="For youth" aria-label="Youth book">Y</span>{{ end }}
                             </span>
                           {{ end }}
                         </div>
                       </div>
                       <div class="reading-modal-details">
                         <div class="reading-modal-header">
-                          {{ if $book.favorite }}
-                            <span class="reading-favorite-pill">
-                              <span class="reading-pill-icon">{{ partial "icon" "star" }}</span>
-                              <span>Favorite</span>
-                            </span>
+                          {{ if or $book.favorite $book.youth }}
+                            <div class="reading-modal-badges">
+                              {{ if $book.favorite }}
+                                <span class="reading-modal-badge">
+                                  <span class="reading-favorite">{{ partial "icon" "star" }}</span>
+                                  <span>Favorite</span>
+                                </span>
+                              {{ end }}
+                              {{ if $book.youth }}
+                                <span class="reading-modal-badge">
+                                  <span class="reading-youth" aria-hidden="true">Y</span>
+                                  <span>Youth</span>
+                                </span>
+                              {{ end }}
+                            </div>
                           {{ end }}
                           <h2 class="reading-modal-title">{{ $book.title }}</h2>
                           {{ with $book.author }}<p class="reading-modal-author">by <strong>{{ . }}</strong></p>{{ end }}
@@ -122,9 +155,25 @@
                         {{ end }}
 
                         <div class="reading-modal-actions">
+                          <span>View on:</span>
+                          {{ with $hardcoverURL }}
+                            {{ $hardcoverIcon := replace (readFile "static/img/hardcover.svg") "hardcover-mark" (printf "hardcover-mark-%s" $book.isbn) }}
+                            <a class="reading-modal-goodreads-link reading-modal-hardcover-link" href="{{ . }}" target="_blank" rel="noopener noreferrer">
+                              <span class="reading-modal-goodreads-icon reading-modal-hardcover-icon" aria-hidden="true">{{ $hardcoverIcon | safeHTML }}</span>
+                              <span>Hardcover</span>
+                            </a>
+                            <span aria-hidden="true">,</span>
+                          {{ end }}
+                          {{ with $storygraphURL }}
+                            <a class="reading-modal-goodreads-link reading-modal-storygraph-link" href="{{ . }}" target="_blank" rel="noopener noreferrer">
+                              <span class="reading-modal-goodreads-icon reading-modal-storygraph-icon" aria-hidden="true">{{ readFile "static/img/storygraph.svg" | safeHTML }}</span>
+                              <span>The StoryGraph</span>
+                            </a>
+                            <span aria-hidden="true">,</span>
+                          {{ end }}
                           <a class="reading-modal-goodreads-link" href="{{ $goodreadsURL }}" target="_blank" rel="noopener noreferrer">
                             <span class="reading-modal-goodreads-icon" aria-hidden="true">{{ partial "icon" "goodreads" }}</span>
-                            <span>View on Goodreads</span>
+                            <span>GoodReads</span>
                           </a>
                         </div>
                       </div>
@@ -152,18 +201,65 @@
       const modalContent = document.getElementById('reading-modal-content');
       if (!modal || !modalContent) return;
 
+      document.querySelectorAll('[data-reading-filter]').forEach((filterButton) => {
+        filterButton.addEventListener('click', () => {
+          const filter = filterButton.dataset.readingFilter;
+          document.querySelectorAll('[data-reading-filter]').forEach((button) => {
+            const active = button === filterButton;
+            button.classList.toggle('is-active', active);
+            button.setAttribute('aria-pressed', String(active));
+          });
+          document.querySelectorAll('.reading-year').forEach((year) => {
+            let visibleBooks = 0;
+            year.querySelectorAll('.reading-book').forEach((book) => {
+              const visible = filter === 'all' || book.dataset[filter] === 'true';
+              book.hidden = !visible;
+              if (visible) visibleBooks += 1;
+            });
+            year.hidden = visibleBooks === 0;
+            if (filter !== 'all' && visibleBooks > 0) {
+              year.querySelector('details').open = true;
+            }
+          });
+        });
+      });
+
+      document.querySelectorAll('.reading-years a').forEach((yearLink) => {
+        yearLink.addEventListener('click', () => {
+          const year = document.getElementById(yearLink.hash.slice(1));
+          const selectedDetails = year && year.querySelector('details');
+          if (!selectedDetails) return;
+
+          document.querySelectorAll('.reading-year details').forEach((details) => {
+            details.open = details === selectedDetails;
+          });
+        });
+      });
+
       function openModal(template) {
         modalContent.innerHTML = '';
         modalContent.appendChild(template.content.cloneNode(true));
         modal.classList.add('is-open');
         modal.setAttribute('aria-hidden', 'false');
         document.body.classList.add('reading-modal-open');
+        modal.querySelector('.reading-modal-close-btn').focus();
       }
 
       function closeModal() {
         modal.classList.remove('is-open');
         modal.setAttribute('aria-hidden', 'true');
         document.body.classList.remove('reading-modal-open');
+      }
+
+      const requestedISBN = new URLSearchParams(window.location.search).get('book');
+      if (requestedISBN) {
+        const bookButton = Array.from(document.querySelectorAll('.reading-book'))
+          .find((button) => button.dataset.readingBook === requestedISBN);
+        const template = bookButton && bookButton.querySelector('.reading-book-expanded-template');
+        if (bookButton && template) {
+          bookButton.closest('.reading-year').querySelector('details').open = true;
+          openModal(template);
+        }
       }
 
       document.addEventListener('click', (e) => {

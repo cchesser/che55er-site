@@ -1,5 +1,6 @@
 ---
 title: "Thank You Emails"
+series: ["email"]
 date: 2019-02-25
 aliases: ['/post/thank-you-emails/']
 resources:
@@ -7,7 +8,7 @@ resources:
   src: "thank-you.png"
 ---
 
-Here is a short post on the importance of thanking people, and a common way I achieve this through email. This is also the final part of my trilogy on guidance with email (_[Email Trilogy](/blog-series#email-trilogy) blog series_).
+Here is a short post on the importance of thanking people, and a common way I achieve this through email. This is also the final post in the email series.
 
 Throughout our work, we are continuously challenged with newer problems to solve. As we encounter these obstacles, we realize we can't do it alone. Consequently, we routinely ask others for help. In my experience, I found I was often asking other engineers to present in a technical meetup that I was helping organize. In these scenarios, I discovered that I was making an ask that required little effort on my behalf, but for someone to say yes, they would have to do a considerable amount of additional work to prepare for a talk. When people accepted this request and ended up helping me, I really wanted to make sure I expressed how I thankful I was. I discovered a simple approach that I found valuable, which are "thank you emails." In this post, I will share how I like to send a follow-up "thank you" through email, after I have thanked them in-person.
 

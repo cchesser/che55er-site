@@ -2,6 +2,7 @@
 title: "The Novelty Trap"
 date: 2019-08-07
 aliases: ['/post/novelty-trap/']
+series: ["Decision Making"]
 resources:
 - name: featured-image-preview
   src: "novelty.png"

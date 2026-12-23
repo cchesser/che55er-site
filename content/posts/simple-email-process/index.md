@@ -1,5 +1,6 @@
 ---
 title: "Simple Email Process"
+series: ["email"]
 date: 2018-12-27
 aliases: ['/post/simple-email-process/']
 resources:

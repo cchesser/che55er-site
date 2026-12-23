@@ -12,6 +12,14 @@ mise install
 mise exec -- hugo --minify
 ```
 
+### Reading data
+
+Look up Goodreads and StoryGraph IDs for books in `data/reading.yaml` and save the results:
+
+```
+mise run evaluate-reading
+```
+
 ### Validation
 
 Utilizing `pyspelling` to enable spelling validation as part of the build process. To run locally:

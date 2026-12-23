@@ -1,70 +1,123 @@
 ---
 years:
   '2026':
+  - title: Raising Empowered Athletes
+    author: Kirsten Jones
+    isbn: '9781637272817'
+    goodreads_id: 135970624
+    cover_url: https://img1.od-cdn.com/ImageType-100/2343-1/%7B96580F9A-6028-4ACC-9A83-4B2AACF824C8%7DIMG100.JPG
+    favorite: false
+    storygraph_id: 65fcb9c2-a2d8-45bf-a22f-e000e10cb41c
+    hardcover_id: raising-empowered-athletes
+  - title: The Steps
+    author: Sylvester Stallone
+    isbn: '9780063443914'
+    goodreads_id: 225282606
+    cover_url: https://img1.od-cdn.com/ImageType-100/0293-1/%7BA4C51287-86E1-4E1F-807B-265DC84B5B36%7DIMG100.JPG
+    favorite: true
+    storygraph_id: 9c21f118-869f-48f7-8ee5-a9e7bc6c6fa3
+    hardcover_id: the-steps-a-memoir
+  - title: Range
+    author: David Epstein
+    isbn: '9789124244668'
+    goodreads_id: 41795733
+    cover_url: https://img1.od-cdn.com/ImageType-100/1191-1/%7B78E195FD-E494-4427-AEE3-AD4C41CD4192%7DImg100.jpg
+    favorite: true
+    storygraph_id: 4e8a92ab-efeb-42b4-a64f-da4da2d1ab11
+    hardcover_id: range
   - title: The Little Things
     author: Andy Andrews
     isbn: '9780718095215'
     goodreads_id: 30649398
     cover_url: https://img1.od-cdn.com/ImageType-100/2824-1/{1985CCD0-AC69-453A-92C5-CFE79B29A054}Img100.jpg
     favorite: false
+    storygraph_id: cfffd398-c118-4829-9471-2d15c0ca3f2f
+    hardcover_id: the-little-things
   - title: The Traveler's Gift
     author: Andy Andrews
     isbn: '9781608144075'
     cover_url: https://img1.od-cdn.com/ImageType-100/1556-1/{ADE01B13-6994-49BD-87F7-33950BDF69EA}Img100.jpg
     favorite: false
+    goodreads_id: '9850654'
+    storygraph_id: 68b57a49-ffc1-465b-94d2-89369f59441b
+    hardcover_id: the-travelers-gift
   - title: Staying Up, Up, Up in a Down, Down World
     author: Zig Ziglar
     isbn: '9781608143979'
     cover_url: https://img3.od-cdn.com/ImageType-100/1556-1/{618F9592-20DE-4607-825C-B77E79710418}Img100.jpg
     favorite: false
+    goodreads_id: '13428198'
+    storygraph_id: 345f9cb9-a4d7-41d7-8909-d9c05fb5cd68
   - title: How to Get What You Want
     author: Zig Ziglar
     isbn: '9780743539142'
     cover_url: https://img2.od-cdn.com/ImageType-100/5054-1/{95595702-6AC8-4890-B34B-61B93A3060CD}Img100.jpg
-    favorite: true
+    favorite: false
+    goodreads_id: '12742260'
+    storygraph_id: 0b0dd0f3-48d4-49bd-b4a7-3a54f33adbd7
+    hardcover_id: how-to-get-what-you-want-2004
   - title: Raising Positive Kids in a Negative World
     author: Zig Ziglar, Tom Ziglar
     isbn: '9781469099965'
     goodreads_id: 808019
     cover_url: https://img1.od-cdn.com/ImageType-100/1088-1/{C91F9DE1-4353-424E-AFF7-A03F06E8F956}Img100.jpg
     favorite: false
+    storygraph_id: 5017c788-885b-4ff3-983b-2b5691fb70bd
   - title: Grit, Spit, and Never Quit
     author: Rob Riggle
     isbn: '9781668648391'
     cover_url: https://img1.od-cdn.com/ImageType-100/4575-1/{4DA5A247-6520-43FC-B093-1CC75965A493}IMG100.JPG
     favorite: false
+    goodreads_id: '246124821'
+    storygraph_id: 3e79420f-0f1d-4bbd-845d-fbc2c07a89c3
+    hardcover_id: grit-spit-and-never-quit
   - title: Unbroken
     author: Laura Hillenbrand
     isbn: '9780739319703'
     cover_url: https://img1.od-cdn.com/ImageType-100/1191-1/{8929EED1-F6D3-49A2-866F-988F4742DA47}Img100.jpg
     favorite: true
+    goodreads_id: '8664353'
+    storygraph_id: 6a4367e4-6ba0-4625-a6d1-ac01e04015b4
   - title: The Inner Game of Tennis
     author: W. Timothy Gallwey
     isbn: '9780739368459'
     cover_url: https://img1.od-cdn.com/ImageType-100/1191-1/{E718BC73-757C-4DA3-9DB3-948D3E33B1DD}IMG100.JPG
     favorite: true
+    goodreads_id: '9848537'
+    storygraph_id: 6340a9cd-1ab6-4ca1-80c4-10a3d1621696
+    hardcover_id: the-inner-game-of-tennis
   - title: Thinking in Systems
     author: Donella Meadows
     isbn: '9781603588478'
     goodreads_id: 3828902
     cover_url: https://covers.openlibrary.org/b/isbn/9781603588478-L.jpg?default=false
     favorite: true
+    storygraph_id: 6519fa1d-a47a-4c38-97e9-275054be926a
+    hardcover_id: thinking-in-systems-a-primer-a-primer
   - title: Out of the Silent Planet
     author: C.S. Lewis
     isbn: '9780007157150'
     goodreads_id: 25350
     cover_url: https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1310984018i/25350.jpg
     favorite: true
+    storygraph_id: e1e0186b-6138-4f42-8d10-ea42d2fa924f
+    hardcover_id: out-of-the-silent-planet
   - title: Big Dumb Eyes
     author: Nate Bargatze
     isbn: '9781668648421'
     cover_url: https://img3.od-cdn.com/ImageType-100/4575-1/{F50290AD-F87A-4908-A6C3-3A6B034DF886}IMG100.JPG
     favorite: false
+    goodreads_id: '234520463'
+    storygraph_id: e97dc33d-92e8-4797-a866-63bbc5ebd0a0
+    hardcover_id: big-dumb-eyes
   - title: 7 Rules of Power
     author: Jeffrey Pfeffer
     isbn: '9781666560121'
     cover_url: https://img2.od-cdn.com/ImageType-100/2343-1/{BE4C5B4B-7FFB-4B1B-BD61-6D52E3C971DC}IMG100.JPG
     favorite: true
+    goodreads_id: '179988707'
+    storygraph_id: 3ea8f89e-fc4b-49ce-9486-72765a441df1
+    hardcover_id: 7-rules-of-power-2022
   '2025':
   - title: King Solomon's Mines
     author: H. Rider Haggard
@@ -72,133 +125,208 @@ years:
     goodreads_id: 23814
     cover_url: https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1418964233i/23814.jpg
     favorite: true
+    youth: true
+    storygraph_id: 291ca6a8-918a-4ca4-a5cb-dc3a0cbf1cec
+    hardcover_id: king-solomons-mines
   - title: 'Slow Productivity: The Lost Art of Accomplishment Without Burnout'
     author: Cal Newport
     isbn: '9780593544853'
     goodreads_id: 197773418
     cover_url: https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1692883158i/197773418.jpg
     favorite: true
+    storygraph_id: c4037cdf-1b2d-4980-ba6a-4317b786242f
+    hardcover_id: slow-productivity
   - title: The Tao of Bill Murray
     author: Gavin Edwards, R. Sikoryak
     isbn: '9780735210318'
     cover_url: https://img3.od-cdn.com/ImageType-100/1191-1/{87EAB72F-433D-4DA9-A70A-A95ABDF9FC1A}Img100.jpg
     favorite: false
+    goodreads_id: '28364337'
+    storygraph_id: 3f9111c5-0d51-4918-9263-52d4f8d0f23c
+    hardcover_id: the-tao-of-bill-murray
   - title: Robinson Crusoe
     author: Daniel Defoe
     isbn: '1948132192'
     cover_url: https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1541386101i/42631589.jpg
     favorite: true
+    youth: true
+    goodreads_id: '42631589'
+    storygraph_id: d0debe14-db48-4145-912d-f9b4beb2d147
+    hardcover_id: robinson-crusoe
   - title: Hillbilly Elegy
     author: J. D. Vance
     isbn: '9780062477521'
     cover_url: https://img3.od-cdn.com/ImageType-100/0293-1/{CAE33633-B80B-4017-8C75-C9D465FF793F}Img100.jpg
     favorite: true
-    notes: A deeply personal memoir reflecting on family, culture, and socioeconomic challenges in Appalachia and the Rust Belt.
+    goodreads_id: '27776577'
+    storygraph_id: 132a3b19-78bc-4ac1-9ebb-6a1628f31932
+    hardcover_id: hillbilly-elegy
+  - title: The Field Guide to Understanding 'Human Error'
+    author: Sidney Dekker
+    isbn: '9780754648260'
+    cover_url: https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1509567788i/36517806.jpg
+    favorite: true
+    goodreads_id: '36517806'
+    storygraph_id: 48dea87d-0874-4ed5-88ec-fc5ba9174998
+    hardcover_id: the-field-guide-to-understanding-human-error
   - title: You Never Know
     author: Tom Selleck, Ellis Henican
     isbn: '9780062945792'
     cover_url: https://img3.od-cdn.com/ImageType-100/0293-1/{1B595569-98F2-4E9E-BCEE-55396E68C39A}IMG100.JPG
     favorite: true
+    goodreads_id: '222859597'
+    storygraph_id: b8d71cc0-90df-4c32-a044-c2fcdbc9c626
   - title: The Princess Bride
     author: William Goldman
     isbn: '9780345418265'
     goodreads_id: 21787
     cover_url: https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1327903636i/21787.jpg
     favorite: true
+    youth: true
+    storygraph_id: dcb5c66b-672a-4844-ad2b-8389d717d077
+    hardcover_id: the-princess-bride
+  - title: 'Learning Systems Thinking: Essential Nonlinear Skills and Practices for
+      Software Professionals'
+    author: Diana Montalion
+    isbn: '9781098151331'
+    goodreads_id: 205977642
+    cover_url: https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1718719368i/205977642.jpg
+    storygraph_id: 64cef193-e587-4c02-a8e6-995c8657de86
   - title: Truman
     author: David McCullough
     isbn: '9780743519700'
     cover_url: https://img2.od-cdn.com/ImageType-100/5054-1/{C57A82DB-FDEB-484C-80F6-89C52A76BA07}Img100.jpg
     favorite: true
+    goodreads_id: '13573564'
+    storygraph_id: 837e4078-1e40-46f2-903a-271be6c6aee2
+    hardcover_id: truman
   - title: Surely You Can't Be Serious
     author: David Zucker, Jim Abrahams, Jerry Zucker
     isbn: '9781250289322'
     cover_url: https://img3.od-cdn.com/ImageType-100/2390-1/{21437383-8D7F-41EA-ACA0-9A0B9B531695}IMG100.JPG
     favorite: true
+    goodreads_id: '123175727'
+    storygraph_id: 1823779f-7146-4deb-a42f-0b220cef359b
   - title: True Grit
     author: Charles Portis
     isbn: '9781585673698'
     goodreads_id: 43612456
     cover_url: https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1302852893i/10035073.jpg
     favorite: true
+    youth: true
+    storygraph_id: 925c302f-d723-4f0c-9bfb-efeb3191b552
+    hardcover_id: true-grit-1968
   '2024':
-  - title: Surely You Can't Be Serious
-    author: David Zucker, Jim Abrahams, Jerry Zucker
-    isbn: '9781250290427'
-    cover_url: https://img1.od-cdn.com/ImageType-100/1493-1/{41F45944-2A75-4DC2-A63D-CBFE61B5FBD7}IMG100.JPG
-    favorite: true
   - title: As You Wish
     author: Cary Elwes, Joe Layden
     isbn: '9781442383463'
     cover_url: https://img1.od-cdn.com/ImageType-100/5054-1/{40EF8F15-76BF-479C-A903-818B7AA3D3F1}Img100.jpg
     favorite: true
+    goodreads_id: '22892030'
+    storygraph_id: b39567d4-f5aa-46af-aa54-2dffbbe3ae24
   - title: John Adams
     author: David McCullough
     isbn: '9780743550864'
     cover_url: https://img2.od-cdn.com/ImageType-100/5054-1/{7B73B911-600E-4429-AE25-4786AE68DD7F}Img100.jpg
     favorite: true
+    goodreads_id: '13573559'
+    storygraph_id: a3b8578f-893f-4a78-a8ca-a9c4b255acda
+    hardcover_id: john-adams
   - title: Mindset
     author: Carol S. Dweck
     isbn: '9781588365231'
     cover_url: https://covers.openlibrary.org/b/isbn/9781588365231-L.jpg?default=false
     favorite: false
+    goodreads_id: '5494321'
+    storygraph_id: b4fd7eab-5db4-4312-aa02-718c840adf81
+    hardcover_id: mindset
   - title: Digital Minimalism
     author: Cal Newport
     isbn: '9780525643555'
     cover_url: https://img1.od-cdn.com/ImageType-100/1191-1/{B606F2D5-1645-44A6-B6C1-3DD4602E3A3A}Img100.jpg
     favorite: true
+    goodreads_id: '43168058'
+    storygraph_id: 2e5af995-80a6-444e-b287-03b6414492ef
+    hardcover_id: digital-minimalism
   - title: The 5AM Club
     author: Robin Sharma
     isbn: '9781443457996'
     cover_url: https://img1.od-cdn.com/ImageType-100/0293-1/{AEEFB1E3-C861-4F16-89F4-4CA4F00E9A3D}Img100.jpg
     favorite: false
+    goodreads_id: '40535259'
+    storygraph_id: 4e7590a2-89d2-4f6f-8170-28337c689ee6
   - title: The Pioneers
     author: David McCullough
     isbn: '9781508279099'
     cover_url: https://img3.od-cdn.com/ImageType-100/5054-1/{545EFF52-FDE3-474A-BC48-0765ABEBE8C5}Img100.jpg
     favorite: false
+    goodreads_id: '42202825'
+    storygraph_id: 8c6ce2ac-f91f-44bd-902e-a5d945e69cb6
+    hardcover_id: the-pioneers-the-heroic-story-of-the-settlers-who-brought-the-american-ideal-west
   - title: The American Spirit
     author: David McCullough
     isbn: '9781508238713'
     cover_url: https://img1.od-cdn.com/ImageType-100/5054-1/{9AD708F0-80C8-478C-BB95-976EDE7593A8}Img100.jpg
     favorite: false
+    goodreads_id: '34536963'
+    storygraph_id: 27ddd085-f687-4fef-9a24-7281274d6659
+    hardcover_id: the-american-spirit-2017
   - title: Never Give Up
     author: Tom Brokaw
     isbn: '9780593742754'
     cover_url: https://img3.od-cdn.com/ImageType-100/1191-1/{FD6ED8FF-C56A-4170-8903-4F25CFD20F0A}IMG100.JPG
     favorite: true
+    goodreads_id: '181823578'
+    storygraph_id: b4159bf1-683e-4083-8a2c-cbcd682f2dbc
+    hardcover_id: never-give-up-a-prairie-familys-story
   - title: Be Useful
     author: Arnold Schwarzenegger
     isbn: '9780593791615'
     cover_url: https://img2.od-cdn.com/ImageType-100/1191-1/{5C4DCD43-E2DE-40C9-836A-6A13EBD90615}IMG100.JPG
     favorite: true
+    goodreads_id: '201906793'
+    storygraph_id: 73bc560d-963d-4d9e-9a80-80ab287ae581
+    hardcover_id: be-useful
   - title: The Wisdom of the Bullfrog
     author: Admiral William H. McRaven
     isbn: '9781549164712'
     cover_url: https://img1.od-cdn.com/ImageType-100/4575-1/{4A19AB51-4B48-4EE7-9587-15234B6FAA70}IMG100.JPG
     favorite: true
+    goodreads_id: '57577314'
+    storygraph_id: 13eb7b7a-5212-4657-ad7c-afc7ebc4c305
+    hardcover_id: the-wisdom-of-the-bullfrog
   - title: On Writing Well, 30th Anniversary Edition
     author: William Zinsser
     isbn: '9780062250506'
     cover_url: https://img2.od-cdn.com/ImageType-100/0293-1/{2288E528-E106-4508-AF4B-D91AD76555D0}Img100.jpg
     favorite: false
+    goodreads_id: '15842179'
+    storygraph_id: '073187f6-2b36-41e3-a0f9-369cfe376b3c'
+    hardcover_id: on-writing-well-30th-anniversary-edition-the-classic-guide-to-writing-nonfiction-paperback-2006-30-anv-rep-ed-william-zinsser
   - title: Thinking in Bets
     author: Annie Duke
     isbn: '9780525532545'
     goodreads_id: 35957157
     cover_url: https://img2.od-cdn.com/ImageType-100/1191-1/{6FBDFFEA-2CB4-4C66-B71E-C7D129FCA3F6}Img100.jpg
     favorite: false
+    storygraph_id: c7410394-dc00-4249-8ad3-bf98a718e1f4
+    hardcover_id: thinking-in-bets
   - title: The Ruthless Elimination of Hurry
     author: John Mark Comer
     isbn: '9780593216248'
     goodreads_id: 43982455
     cover_url: https://covers.openlibrary.org/b/isbn/9780593216248-L.jpg?default=false
     favorite: false
+    storygraph_id: 915de708-fa2c-4d44-9d89-b59ac7388aec
+    hardcover_id: the-ruthless-elimination-of-hurry
   - title: The Four Loves
     author: C. S. Lewis
     isbn: '9781418590468'
     cover_url: https://covers.openlibrary.org/b/isbn/9781418590468-L.jpg?default=false
     favorite: false
+    goodreads_id: '41084415'
+    storygraph_id: 07b24b20-c85b-4ceb-a2db-dd70b299b07c
+    hardcover_id: the-four-loves
   '2023':
   - title: The Hobbit
     author: J.R.R. Tolkien
@@ -206,203 +334,311 @@ years:
     goodreads_id: 17464890
     cover_url: https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1369870816i/17464890.jpg
     favorite: true
+    youth: true
+    storygraph_id: 226b75f0-e516-4524-a9d0-405636d8794f
+    hardcover_id: the-hobbit
   - title: The Screwtape Letters
     author: C. S. Lewis
     isbn: '9780062243737'
     cover_url: https://img2.od-cdn.com/ImageType-100/0293-1/{63918149-2797-47E0-9895-DBEE60F97563}IMG100.JPG
     favorite: true
+    goodreads_id: '15820647'
+    storygraph_id: 9ce3b137-2caa-45d9-9d07-19342adcad02
+    hardcover_id: the-screwtape-letters
   - title: The World According to Mister Rogers
     author: Fred Rogers
     isbn: '9781401398682'
     cover_url: https://covers.openlibrary.org/b/isbn/9781401398682-L.jpg?default=false
     favorite: true
+    goodreads_id: '34479343'
+    storygraph_id: 0bc2337a-4f44-4c5f-9936-dee74dc212f2
+    hardcover_id: the-world-according-to-mister-rogers
   - title: Atomic Habits
     author: James Clear
     isbn: '9781524779269'
     cover_url: https://img2.od-cdn.com/ImageType-100/1191-1/{7AD5EDFA-C544-4B69-80A2-9356BB99E131}Img100.jpg
     favorite: true
+    goodreads_id: '51877253'
+    storygraph_id: 59b1636b-0827-470c-b8d7-373637fb9ac3
+    hardcover_id: atomic-habits
   - title: The Stories We Tell
     author: Joanna Gaines
     isbn: '9781400333899'
     goodreads_id: 61953559
     cover_url: https://img2.od-cdn.com/ImageType-100/0354-1/{B74C25DD-3E4D-45D4-BE0E-2D571430D56D}IMG100.JPG
     favorite: false
+    storygraph_id: 0bff008e-6c37-4b71-8995-a04bdff6674a
+    hardcover_id: the-stories-we-tell-every-piece-of-your-story-matters
   - title: Tuesdays with Morrie
     author: Mitch Albom
     isbn: '9780739311134'
     cover_url: https://img3.od-cdn.com/ImageType-100/1191-1/{F6E07153-B545-45DC-9CF2-292A0FD14B5B}IMG100.JPG
     favorite: false
+    goodreads_id: '9818521'
+    storygraph_id: b905125f-f20c-4eb3-bb32-8532bb4de45a
+    hardcover_id: tuesdays-with-morrie-1997
   - title: How Happiness Happens
     author: Max Lucado
     isbn: '9780718074265'
     goodreads_id: 42772053
     cover_url: https://img3.od-cdn.com/ImageType-100/2824-1/{FDF54CBE-B801-4EAA-BCEB-CA587D936355}Img100.jpg
     favorite: false
+    storygraph_id: af1d0c44-e889-4f4b-b988-2669ac4bfbb1
+    hardcover_id: how-happiness-happens
   - title: 101 Essays That Will Change the Way You Think
     author: Brianna Wiest
     isbn: '9781977386861'
     goodreads_id: 32998876
     cover_url: https://img1.od-cdn.com/ImageType-100/1219-1/{60CE4E98-7A3D-4575-B6F5-A2DFF7DA2DC1}IMG100.JPG
     favorite: false
+    storygraph_id: e60b49c1-1230-4c75-9584-f1baee239c87
+    hardcover_id: 101-essays-that-will-change-the-way-you-think
   - title: The Mister Rogers Effect
     author: Dr. Anita Knight Kuhnley
     isbn: '9781545915707'
     goodreads_id: 51122520
     cover_url: https://img2.od-cdn.com/ImageType-100/1181-1/{E7FAD797-A233-434D-97FF-9CD64232D9CC}Img100.jpg
     favorite: false
+    storygraph_id: 8e371e50-abe0-4fd0-a0f0-641c3e217719
+    hardcover_id: the-mister-rogers-effect
   - title: So Many Steves
     author: Steve Martin, Adam Gopnik
     isbn: '9798985080216'
     cover_url: https://covers.openlibrary.org/b/isbn/9798985080216-L.jpg?default=false
     favorite: false
+    goodreads_id: '146673550'
+    storygraph_id: 1bfcac3b-91cd-4962-887b-19c7517b1607
+    hardcover_id: so-many-steves
   - title: Getting Things Done
     author: David Allen
     isbn: '9780698161863'
     cover_url: https://img1.od-cdn.com/ImageType-100/1523-1/{143BD84F-790F-4734-BE68-DB7799C85384}Img100.jpg
     favorite: true
+    goodreads_id: '22573850'
+    storygraph_id: df4c535c-7e4d-452c-8371-986625e5d58b
+    hardcover_id: getting-things-done
   - title: Anxious for Nothing
     author: Max Lucado
     isbn: '9780718098971'
     cover_url: https://img1.od-cdn.com/ImageType-100/2824-1/{EE41508B-349B-4A9B-9C5D-84071404EEEC}Img100.jpg
     favorite: false
+    goodreads_id: '56667332'
+    storygraph_id: 8d77208f-ce2e-4681-a28d-21162eef92b8
+    hardcover_id: anxious-for-nothing-finding-calm-in-a-chaotic-world
   - title: No Pain, No Gaines
     author: Chip Gaines
     isbn: '9780785237945'
     goodreads_id: 56168175
     cover_url: https://img1.od-cdn.com/ImageType-100/0354-1/{26043441-ABD8-4388-BA5E-BE8C5CB662AB}Img100.jpg
     favorite: false
+    storygraph_id: 7398bf0b-f032-47f6-a94b-261698d1b7d0
+    hardcover_id: no-pain-no-gaines
   - title: The Answer Is . . .
     author: Alex Trebek
     isbn: '9781797115894'
     cover_url: https://img2.od-cdn.com/ImageType-100/5054-1/{EC499293-2A9D-4C51-ADDE-4FC1A327F2AE}Img100.jpg
     favorite: false
+    goodreads_id: '52964214'
+    storygraph_id: 2d70e40b-4a0a-42ae-b364-1fb58913a452
+    hardcover_id: the-answer-is
   - title: Can't Hurt Me
     author: David Goggins
     isbn: '9781544512266'
     cover_url: https://img1.od-cdn.com/ImageType-100/2281-1/{ED912E01-9A4D-4D88-9B08-A33452182C26}IMG100.JPG
     favorite: true
+    goodreads_id: '42871575'
+    storygraph_id: b0695205-619e-41eb-b28b-a1ba2fa961cd
+    hardcover_id: cant-hurt-me
   - title: Dare to Lead
     author: Brené Brown
     isbn: '9781984844224'
     cover_url: https://img1.od-cdn.com/ImageType-100/1191-1/{42626811-1908-4B8D-8A28-B6F1F18402F7}Img100.jpg
     favorite: false
+    goodreads_id: '59712416'
+    storygraph_id: 7c674da7-ed78-46d4-996c-0241b143aa61
+    hardcover_id: dare-to-lead
   - title: The Power of Regret
     author: Daniel H. Pink
     isbn: '9780593555576'
     goodreads_id: 58446721
     cover_url: https://img3.od-cdn.com/ImageType-100/1191-1/{FEB70111-1423-4170-9198-DAF501556C38}Img100.jpg
     favorite: false
+    storygraph_id: 98a7b750-591e-4fdb-9fbb-be898d43d2de
+    hardcover_id: the-power-of-regret
   - title: Still Foolin' 'Em
     author: Billy Crystal
     isbn: '9781427229250'
     cover_url: https://img1.od-cdn.com/ImageType-100/1493-1/{9819263D-E746-44AF-A295-D1B68ECDAE70}Img100.jpg
     favorite: false
+    goodreads_id: '20424465'
+    storygraph_id: 5493cf7e-16f3-4c4b-9853-aee9ec458551
+    hardcover_id: still-foolin-em-where-ive-been-where-im-going-and-where-the-hell-are-my-keys
   - title: I Know Why the Caged Bird Sings
     author: Maya Angelou
     isbn: '9780307879387'
     cover_url: https://img1.od-cdn.com/ImageType-100/1191-1/{22BA17D1-E669-4096-9522-FDC7CD9FE9AB}Img100.jpg
     favorite: false
+    goodreads_id: '10126632'
+    storygraph_id: cb59df25-6881-46f1-aeb3-3b2e2014dde7
+    hardcover_id: i-know-why-the-caged-bird-sings
   '2022':
+  - title: Team Topologies
+    author: Matthew Skelton, Manuel Pais
+    isbn: '1942788819'
+    cover_url: https://ic.od-cdn.com/resize?type=auto&width=536&quality=80&force=true&height=715&url=%2FImageType-100%2F0439-1%2F%257B503DBF1F-55D4-45D9-A676-9618D83A8651%257DIMG100.JPG
+    favorite: true
+    goodreads_id: '44135420'
+    storygraph_id: b1203380-15f8-4304-96ac-45891c9e82e2
   - title: Extreme Ownership
     author: Jocko Willink, Leif Babin
     isbn: '9781427264305'
     cover_url: https://img1.od-cdn.com/ImageType-100/1493-1/{0F9331A5-1584-40D8-B8F4-0967CDFD89D3}IMG100.JPG
     favorite: true
+    goodreads_id: '25331974'
+    storygraph_id: df662d8a-f097-4bc6-89f4-47bfbb9082e4
   - title: But Enough About Me
     author: Burt Reynolds, Jon Winokur
     isbn: '9780698409699'
     cover_url: https://img3.od-cdn.com/ImageType-100/1191-1/{115EFD00-667D-45C7-8BE9-DA254B1F2624}Img100.jpg
     favorite: false
+    goodreads_id: '24994142'
+    storygraph_id: 33647212-7ea0-48a5-93f8-7442220ae884
   - title: Is this Anything?
     author: Jerry Seinfeld
     isbn: '9781797113067'
     cover_url: https://img2.od-cdn.com/ImageType-100/5054-1/{907B16F9-D55C-45D9-BE36-18C136376158}Img100.jpg
     favorite: false
+    goodreads_id: '50716236'
+    storygraph_id: 109e7769-0352-4204-86a9-3b33353c4d01
+    hardcover_id: is-this-anything
   - title: Coming Back Stronger
     author: Drew Brees, Christ Fabry
     isbn: '9781414339450'
     cover_url: https://covers.openlibrary.org/b/isbn/9781414339450-L.jpg?default=false
     favorite: true
+    goodreads_id: '8475335'
+    storygraph_id: a19b9ea6-2743-4242-8b98-bf93688aa558
   - title: It Worked For Me
     author: Colin Powell
     isbn: '9780062135155'
     cover_url: https://img2.od-cdn.com/ImageType-100/0293-1/{7D59C6C1-AD82-4548-83A5-2018B8701405}Img100.jpg
     favorite: true
+    goodreads_id: '13425639'
+    storygraph_id: 93fd9979-1fac-4bbb-8371-56d04bf9bb08
+    hardcover_id: it-worked-for-me-49eb6667-9427-4ede-9407-7efd1011c530
   - title: Greenlights
     author: Matthew McConaughey
     isbn: '9780593294185'
     goodreads_id: 52838315
     cover_url: https://img3.od-cdn.com/ImageType-100/1191-1/{17FF81C0-4980-47EA-869F-81F43FF256D1}IMG100.JPG
     favorite: true
+    storygraph_id: e93ec945-81ab-476f-b33e-1041d25437f5
+    hardcover_id: greenlights
   - title: No Time Like the Future
     author: Michael J. Fox
     isbn: '9781250771513'
     cover_url: https://img3.od-cdn.com/ImageType-100/1493-1/{9F167596-F25B-4C8C-9891-00126EFED87F}IMG100.JPG
     favorite: true
+    goodreads_id: '56606878'
+    storygraph_id: 6693937e-21cb-4f19-a384-0f70ef11f132
+    hardcover_id: no-time-like-the-future-an-optimist-considers-mortality-2020
   - title: Daring Greatly
     author: Brené Brown
     isbn: '9781984839282'
     cover_url: https://img2.od-cdn.com/ImageType-100/1191-1/{DA19D5D9-254F-410E-96D1-E2326CB872A7}Img100.jpg
     favorite: false
+    goodreads_id: '40694693'
+    storygraph_id: c2ea6d65-b7be-46cc-852b-195205397e31
+    hardcover_id: daring-greatly
   - title: The 5 Second Rule
     author: Mel Robbins
     isbn: '9781682612392'
     cover_url: https://img2.od-cdn.com/ImageType-100/4051-1/{FD61B338-7960-4215-8DE8-C514BC8D973A}IMG100.JPG
     favorite: false
+    goodreads_id: '34189313'
+    storygraph_id: 33542301-5d5e-464d-a3ea-47b6e0a1c32a
+    hardcover_id: the-5-second-rule
   - title: Team of Teams
     author: General Stanley McChrystal, Tantum Collins, David Silverman
     isbn: '9780698189607'
     cover_url: https://img1.od-cdn.com/ImageType-100/1191-1/{9B351052-2E15-4517-A418-CB176E95F1A5}Img100.jpg
     favorite: false
+    goodreads_id: '25065680'
+    storygraph_id: 4d39d562-7028-416f-ad1a-cd4ba66344cc
   '2021':
   - title: How to Stop Worrying and Start Living
     author: Dale Carnegie
     isbn: '9780743543187'
     cover_url: https://img2.od-cdn.com/ImageType-100/5054-1/{1E217D98-18A3-428D-901D-FBE3EB479C43}IMG100.JPG
     favorite: true
+    goodreads_id: '17924356'
+    storygraph_id: bbe4a9ec-147b-4ea1-868f-a6e45c73eb3f
+    hardcover_id: how-to-stop-worrying-and-start-living
   - title: The SPEED of Trust
     author: Stephen M.R. Covey
     isbn: '9780743561983'
     cover_url: https://img2.od-cdn.com/ImageType-100/5054-1/{729EB6F8-7E4B-4A51-B0F4-9294E83FA51A}Img100.jpg
     favorite: true
+    goodreads_id: '15803482'
+    storygraph_id: ec1736a8-f850-4b20-a6cb-4e0f0530b1b3
+    hardcover_id: the-speed-of-trust-the-one-thing-that-changes-everything
   - title: Smart Talk
     author: Lisa B. Marshall
     isbn: '9781427229281'
     goodreads_id: 15793102
     cover_url: https://img2.od-cdn.com/ImageType-100/1493-1/{BD193422-C70E-4532-B98A-8D044685512F}Img100.jpg
     favorite: false
+    storygraph_id: a3d0074e-f258-404e-a71b-450ef69dd284
+    hardcover_id: smart-talk
   - title: 12 Rules for Life
     author: Jordan B. Peterson
     isbn: '9780735275850'
     cover_url: https://img3.od-cdn.com/ImageType-100/1191-1/{C27AB72C-AA23-4324-9BDC-65BEBAB5FEA5}IMG100.JPG
     favorite: true
+    goodreads_id: '38140784'
+    storygraph_id: 7b69a4a1-70df-4759-b3b3-c7eb57822fbb
+    hardcover_id: 12-rules-for-life-an-antidote-to-chaos
   - title: Reply All... and Other Ways to Tank Your Career
     author: Richie Frieman
     isbn: '9781427233493'
     goodreads_id: 17286950
     cover_url: https://img1.od-cdn.com/ImageType-100/1493-1/{4FE6576E-110E-4AEC-9109-A4CA8ADAA819}Img100.jpg
     favorite: false
+    storygraph_id: 45898183-f3cb-4190-adfd-520c44f86ccf
+    hardcover_id: reply-alland-other-ways-to-tank-your-career
   - title: Talking to Strangers
     author: Malcolm Gladwell
     isbn: '9781549150340'
     cover_url: https://img1.od-cdn.com/ImageType-100/0887-1/{06052ABF-9472-4A56-82D6-466BEE89F153}Img100.jpg
     favorite: false
+    goodreads_id: '44024893'
+    storygraph_id: 58ac1d6c-52d2-4a35-ab73-5c7b3c2e9912
+    hardcover_id: talking-to-strangers
   - title: How to Talk to Anyone
     author: Leil Lowndes
     isbn: '9781593163051'
     cover_url: https://img3.od-cdn.com/ImageType-100/0482-1/{C319BC3A-7929-471D-A594-20BFC11E5D5A}Img100.jpg
     favorite: false
+    goodreads_id: '31314049'
+    storygraph_id: 9b385918-61a9-4d0d-8c1f-e0b64af54d70
+    hardcover_id: how-to-talk-to-anyone
   '2020':
   - title: The 7 Habits of Highly Effective People
     author: Stephen R. Covey
     isbn: '9781442350816'
     cover_url: https://img2.od-cdn.com/ImageType-100/5054-1/{CFABC359-4362-4793-9E7D-8B15581717F0}IMG100.JPG
     favorite: true
+    goodreads_id: '51632405'
+    storygraph_id: de25cb58-cf51-4578-8fd5-803a04d6052f
+    hardcover_id: the-7-habits-of-highly-effective-people
   - title: Good to Great
     author: Jim Collins
     isbn: '9780062045874'
     cover_url: https://img2.od-cdn.com/ImageType-100/0293-1/{33FC081B-E9BD-4504-A89C-205E498FA695}Img100.jpg
     favorite: true
+    goodreads_id: '13621241'
+    storygraph_id: 013f25e4-ed17-471c-9690-cbd43338fc24
+    hardcover_id: good-to-great-why-some-companies-go-from-good-to-great
   '2019':
   - title: Endurance
     author: Scott Kelly
@@ -410,131 +646,186 @@ years:
     goodreads_id: 29947651
     cover_url: https://img1.od-cdn.com/ImageType-100/1191-1/{0D894538-59A2-48C9-AC39-498B9A92FC06}Img100.jpg
     favorite: false
+    storygraph_id: b6cb25a8-67c4-4100-8858-0c312f561490
   - title: 10% Happier
     author: Dan Harris
     isbn: '9780062331892'
     cover_url: https://img3.od-cdn.com/ImageType-100/0293-1/{EC989FF7-1CCE-4E63-8E98-1A9115DCC6CF}Img100.jpg
     favorite: false
+    goodreads_id: '18655906'
+    storygraph_id: 3068ca4f-e661-402a-bff3-cbab24371c81
+    hardcover_id: 10-happier
   - title: How Successful People Think
     author: John C. Maxwell
     isbn: '9781600246104'
     cover_url: https://img2.od-cdn.com/ImageType-100/4575-1/{2C878ECB-FE8C-444A-854B-63AB5065ED08}IMG100.JPG
     favorite: false
+    goodreads_id: '9850004'
+    storygraph_id: 35bc9d78-4cba-464e-aded-ccab2c0f703c
+    hardcover_id: how-successful-people-think-change-your-thinking-change-your-life
   - title: Pre-Suasion
     author: Robert Cialdini
     isbn: '9781508223207'
     cover_url: https://img1.od-cdn.com/ImageType-100/5054-1/{E08F312D-ABCE-4F7E-8DBB-5747543EC610}Img100.jpg
     favorite: false
+    goodreads_id: '29240060'
+    storygraph_id: a141431f-8e54-4d38-8f23-db199311732e
+    hardcover_id: pre-suasion-2016
   - title: Thinking
     author: John Brockman
     isbn: '9781494582005'
     goodreads_id: 17349252
     cover_url: https://img3.od-cdn.com/ImageType-100/1219-1/{5D19A7A1-6191-49C2-B0DA-5828449D2825}Img100.jpg
     favorite: false
+    storygraph_id: dde587a9-3078-4601-9021-6dec53846b4c
+    hardcover_id: thinking
   - title: Elastic
     author: Leonard Mlodinow
     isbn: '9780147521958'
     goodreads_id: 34342016
     cover_url: https://img1.od-cdn.com/ImageType-100/1191-1/{2E1032F1-4903-49E1-82F4-8095A168DDBB}Img100.jpg
     favorite: false
+    storygraph_id: c9d6f542-4ac3-4b03-8e9f-b70b6fbb8d23
+    hardcover_id: elastic
   '2018':
   - title: Deep Work
     author: Cal Newport
     isbn: '9781478930082'
     cover_url: https://img3.od-cdn.com/ImageType-100/0887-1/{665F472C-4CDD-425F-A585-7B61C25864F3}Img100.jpg
     favorite: true
+    goodreads_id: '36222935'
+    storygraph_id: c6f733e1-56eb-4133-8e1e-f5ecb6a980ba
+    hardcover_id: deep-work
   - title: The Purpose Driven Life
     author: Rick Warren
     isbn: '9780310329992'
     goodreads_id: 56495
     cover_url: https://img2.od-cdn.com/ImageType-100/0354-1/{CA8C8DC7-B863-4E1F-8055-12B95A075F24}IMG100.JPG
     favorite: false
+    storygraph_id: d728ea55-3707-4bdf-a358-9c27c166bdb7
+    hardcover_id: the-purpose-driven-life-89728d1e-a4a4-4c47-85a5-85b8d7b91ed4
   - title: The Little Book of Hygge
     author: Meik Wiking
     isbn: '9780062676467'
     cover_url: https://img1.od-cdn.com/ImageType-100/0293-1/{BBC27896-7C87-438A-88C1-3AC74F9E2941}Img100.jpg
     favorite: false
+    goodreads_id: '32497593'
+    storygraph_id: 6beb8b7a-d639-4458-94e5-7d665fca42e0
+    hardcover_id: the-little-book-of-hygge
   - title: What the Most Successful People Do Before Breakfast
     author: Laura Vanderkam
     isbn: '9781469001234'
     cover_url: https://img3.od-cdn.com/ImageType-100/1088-1/{FBA8056F-E2A8-4282-A230-903913E628CE}Img100.jpg
     favorite: false
+    goodreads_id: '15789912'
+    storygraph_id: 494b0242-28a2-4e58-a83f-3612b7e267e0
+    hardcover_id: what-the-most-successful-people-do-before-breakfast-2012
   - title: Smarter Faster Better
     author: Charles Duhigg
     isbn: '9780449806494'
     cover_url: https://img3.od-cdn.com/ImageType-100/1191-1/{15BECE6A-BE11-4B6A-8355-944B5AA031A3}Img100.jpg
     favorite: false
+    goodreads_id: '25734321'
+    storygraph_id: 0bf5bb37-a9c5-4688-adef-14e8c0fe74bd
+    hardcover_id: smarter-faster-better
   - title: Capital Gaines
     author: Chip Gaines
     isbn: '9780785216223'
     cover_url: https://img3.od-cdn.com/ImageType-100/2824-1/{6CA8E015-3075-40B7-A4E5-A1CFDE2130ED}Img100.jpg
     favorite: true
+    goodreads_id: '56343884'
+    storygraph_id: d2b2af3b-c996-49f0-bf51-5913eb952b31
+    hardcover_id: capital-gaines
   - title: How to Win Friends and Influence People
     author: Dale Carnegie
     isbn: '9780743544719'
     cover_url: https://img2.od-cdn.com/ImageType-100/5054-1/{E30A6B4E-30B5-4A09-97AB-274494C3C193}IMG100.JPG
     favorite: true
+    goodreads_id: '7464973'
+    storygraph_id: 7d827a0d-db49-41b6-8f3b-d6d5d8ef7721
+    hardcover_id: how-to-win-friends-and-influence-people
   - title: Thinking, Fast and Slow
     author: Daniel Kahneman
     isbn: '9780739357996'
     cover_url: https://img2.od-cdn.com/ImageType-100/1191-1/{D634F1A6-E460-4147-B12D-5CD7E73DE26E}Img100.jpg
     favorite: true
+    goodreads_id: '13135899'
+    storygraph_id: 27ab8e33-3526-4c33-82ae-58b5925c8312
+    hardcover_id: thinking-fast-and-slow
   - title: Dealing with People You Can't Stand
     author: Rick Brinkman, Rick Kirschner
     isbn: '9780071785730'
     cover_url: https://img3.od-cdn.com/ImageType-100/0018-1/{623F6376-024D-4B1C-92A4-9B3FDB26ABA1}Img100.jpg
     favorite: false
+    goodreads_id: '18888097'
+    storygraph_id: f17dec83-0f31-4e7c-94c2-f718dd7d1aa2
   - title: Talk Like TED
     author: Carmine Gallo
     isbn: '9781427236203'
     goodreads_id: 17910144
     cover_url: https://img1.od-cdn.com/ImageType-100/1493-1/{150AF823-5574-4587-A0ED-2C893BF1FC6F}Img100.jpg
     favorite: false
+    storygraph_id: 7fcb4885-6765-410b-9835-4b6d428ad835
+    hardcover_id: talk-like-ted
   - title: Verbal Judo, Updated Edition
     author: George J. Thompson PhD, Jerry B. Jenkins
     isbn: '9781470860172'
     goodreads_id: 865508
     cover_url: https://img3.od-cdn.com/ImageType-100/0887-1/{21C924D6-EED8-4487-835E-81D5BBCD240F}Img100.jpg
     favorite: true
+    storygraph_id: ab364347-5343-4b80-837c-8a544b6d9780
+    hardcover_id: verbal-judo-updated-edition
   - title: Unshakeable
     author: Tony Robbins, Peter Mallouk
     isbn: '9781508232711'
     cover_url: https://img1.od-cdn.com/ImageType-100/5054-1/{EC974AFE-571A-4703-8A6C-139DC4A8CE76}Img100.jpg
     favorite: false
+    goodreads_id: '33253022'
+    storygraph_id: 323fa68b-e18c-4004-974c-381daf8c6b38
   - title: Awaken the Giant Within
     author: Tony Robbins
     isbn: '9780743568456'
     cover_url: https://img2.od-cdn.com/ImageType-100/5054-1/{3D3F778B-83CD-4653-BCAB-80627FB068A0}Img100.jpg
     favorite: false
+    goodreads_id: '10155267'
+    storygraph_id: b6b647a8-17c9-45fd-9ccb-099061028c14
+    hardcover_id: awaken-the-giant-within-2012
   - title: Find Your Why
     author: Simon Sinek, David Mead, Peter Docker
     isbn: '9781524703929'
     goodreads_id: 29496432
     cover_url: https://img1.od-cdn.com/ImageType-100/1191-1/{B7EEEBA8-3247-401B-9D60-C14516BA5EAC}Img100.jpg
     favorite: true
+    storygraph_id: c667ec14-2d57-45b2-9c4c-ca1feece7795
   - title: Grit
     author: Angela Duckworth
     isbn: '9781442397149'
     cover_url: https://img2.od-cdn.com/ImageType-100/5054-1/{416074D3-1D9A-4C57-9656-B4683724DD5F}Img100.jpg
     favorite: false
+    goodreads_id: '25813921'
+    storygraph_id: e8e15592-7bc7-4fc1-8ef0-e61e40fee657
+    hardcover_id: grit
   - title: Make Your Bed
     author: Admiral William H. McRaven
     isbn: '9781478968177'
     cover_url: https://img1.od-cdn.com/ImageType-100/4575-1/{FEF8CC71-F4A4-40A5-92FB-F003A0B3AD21}Img100.jpg
     favorite: true
+    goodreads_id: '45731813'
+    storygraph_id: 1f7f6f8d-7ada-4233-b3ee-4af4fe2911d6
+    hardcover_id: make-your-bed-with-skipper-the-seal
   - title: Death by Meeting
     author: Patrick Lencioni
     isbn: '9781593974497'
     goodreads_id: 49040
     cover_url: https://img3.od-cdn.com/ImageType-100/1493-1/{4BE570AC-86A7-4DE1-BB05-91CBD7633FE1}Img100.jpg
     favorite: false
-  - title: Death by Meeting
-    author: Patrick M. Lencioni
-    isbn: '9780470893876'
-    cover_url: https://img2.od-cdn.com/ImageType-100/0128-1/{DD737151-42E2-4B71-924F-E7D5B391CD77}Img100.jpg
-    favorite: false
+    storygraph_id: a7ea0570-dfea-4ed8-983b-b2acce959ba5
+    hardcover_id: death-by-meeting
   - title: Let's Stop Meeting Like This
     author: Dick Axelrod, Emily Axelrod
     isbn: '9781626560857'
     cover_url: https://img3.od-cdn.com/ImageType-100/6852-1/{F2EEB139-45CE-40CE-B944-566BA6167386}IMG100.JPG
     favorite: false
+    goodreads_id: '22919707'
+    storygraph_id: 47f34259-7525-4fbc-b286-2dbb86dc5793
+    hardcover_id: lets-stop-meeting-like-this

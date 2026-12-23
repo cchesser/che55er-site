@@ -1,3 +1,11 @@
 [tools]
 go = "1.27.1"
-hugo = "0.170.1"
+hugo = "0.173.0"
+
+[tasks.evaluate-reading]
+description = "Look up and save StoryGraph IDs for books in data/reading.yaml"
+run = "ruby scripts/evaluate-reading.rb --storygraph --goodreads --write"
+
+[tasks.evaluate-reading-hardcover]
+description = "Look up and save Hardcover IDs using the Hardcover API key from envsec"
+run = "envsec -c che55er-site run --inject 'ruby scripts/evaluate-reading.rb --hardcover --write'"

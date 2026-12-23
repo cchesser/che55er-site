@@ -1,6 +1,7 @@
 ---
 title: "Decisions: The Pursuit of Options"
 date: 2019-08-18
+series: ["Decision Making"]
 aliases: ['/post/decisions-the-pursuit-of-options/']
 resources:
 - name: featured-image-preview

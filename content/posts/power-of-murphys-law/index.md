@@ -1,6 +1,7 @@
 ---
 title: "The Power of Murphy's Law"
 date: 2019-07-17
+series: ["Decision Making"]
 aliases: ['/post/power-of-murphys-law/']
 resources:
 - name: featured-image-preview

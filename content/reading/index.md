@@ -1,6 +1,6 @@
 ---
 title: Reading
-description: Books I have read and want to remember.
+description: Books that I have consumed over the years.
 showDate: false
 showReadingTime: false
 showWordCount: false

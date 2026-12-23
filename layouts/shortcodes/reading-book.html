@@ -1,0 +1,16 @@
+{{- $isbn := .Get "isbn" -}}
+{{- $bookTitle := "" -}}
+{{- range $books := hugo.Data.reading.years -}}
+  {{- range $book := $books -}}
+    {{- if eq (printf "%v" $book.isbn) $isbn -}}
+      {{- $bookTitle = $book.title -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if not $isbn -}}
+  {{- errorf "reading-book shortcode requires an isbn parameter (page: %s)" .Page.Path -}}
+{{- else if not $bookTitle -}}
+  {{- errorf "reading-book shortcode could not find ISBN %q in data/reading.yaml (page: %s)" $isbn .Page.Path -}}
+{{- end -}}
+{{- $href := printf "%s?book=%s" ("reading" | relURL) ($isbn | urlquery) -}}
+<a href="{{ $href }}" target="_blank" rel="noopener noreferrer"><em>{{ $bookTitle }}</em></a>

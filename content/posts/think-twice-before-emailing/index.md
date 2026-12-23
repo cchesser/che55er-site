@@ -1,5 +1,6 @@
 ---
 title: "Think Twice Before Emailing"
+series: ["email"]
 date: 2019-01-31
 aliases: ['/post/think-twice-before-emailing/']
 resources:
@@ -31,4 +32,4 @@ You can slightly change this behavior, by not indicating to your team that it is
 
 While, I believe it is important to have your own approach of how you digest email, don't assume you know how other people digest their emails. Avoid sending emails in the after hours that invite a response when it simply isn't urgent. If it can wait till the morning, allow it to be delivered with that same timeline.
 
-_This is the second part of the [Email Trilogy](/blog-series#email-trilogy) blog series_.
+_This is the second post in the email series._

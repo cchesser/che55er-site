@@ -17,12 +17,6 @@
   weight = 10
 
 [[main]]
-  name = "series"
-  pre = "list"
-  pageRef = "blog-series"
-  weight = 15
-
-[[main]]
   name = "talks"
   pre = "microphone"
   pageRef = "talks"
@@ -35,9 +29,9 @@
   weight = 25
 
 [[main]]
-  name = "articles"
-  pre = "newspaper"
-  pageRef = "articles"
+  name = "reading"
+  pre = "book"
+  pageRef = "reading"
   weight = 30
 
 [[main]]
@@ -46,11 +40,11 @@
   pageRef = "projects"
   weight = 35
 
-# [[main]]
-#   name = "reading"
-#   pre = "book"
-#   pageRef = "reading"
-#   weight = 40
+[[main]]
+  name = "articles"
+  pre = "newspaper"
+  pageRef = "articles"
+  weight = 40
 
 [[main]]
   identifier = "linkedin"

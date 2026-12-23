@@ -60,17 +60,92 @@ body.dark .reading-description {
 
 .reading-years a:hover,
 .reading-years a:focus-visible {
-  background: var(--color-primary-600);
-  border-color: var(--color-primary-600);
+  background: #2563eb;
+  border-color: #2563eb;
   color: #ffffff;
   outline: none;
   transform: translateY(-2px);
+}
+
+.reading-tools {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  margin-top: 1rem;
+}
+
+.reading-filters {
+  align-items: center;
+  display: flex;
+}
+
+.reading-filters {
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.reading-filters button {
+  align-items: center;
+  background: transparent;
+  border: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+  border-radius: 999px;
+  color: inherit;
+  cursor: pointer;
+  display: inline-flex;
+  gap: 0.45rem;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 0.3rem 0.75rem;
+  text-decoration: none;
+  transition: background 0.18s, color 0.18s, transform 0.18s;
+}
+
+.reading-filters button.is-active {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #fff;
+}
+
+.reading-filters button:hover {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.reading-filters button.is-active:hover {
+  background: #2563eb;
+}
+
+.reading-filters button.is-active .reading-favorite,
+.reading-filters button.is-active .reading-youth {
+  background: #fff !important;
+  border-color: #2563eb;
+  color: #2563eb !important;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 28%);
+}
+
+.reading-filters button:focus-visible {
+  outline: 2px solid var(--color-primary-500, #3b82f6);
+  outline-offset: 2px;
+}
+
+.reading-filters .reading-favorite,
+.reading-filters .reading-youth {
+  flex: 0 0 1.75rem;
 }
 
 /* Year Shelf Section */
 .reading-year {
   border-top: 1px solid color-mix(in srgb, currentColor 14%, transparent);
   scroll-margin-top: 5rem;
+}
+
+.reading-year[hidden],
+.reading-book[hidden] {
+  display: none !important;
 }
 
 .reading-year details {
@@ -201,17 +276,18 @@ body.dark .reading-description {
 /* Favorite Star Badge */
 .reading-favorite {
   align-items: center;
-  background: #f5b700;
+  background: #2563eb !important;
+  border: 1px solid #fff;
+  box-sizing: border-box;
   border-radius: 50%;
-  color: #261a00;
+  color: #fff !important;
   display: flex;
   height: 1.75rem;
   justify-content: center;
-  position: absolute;
-  right: 0.45rem;
-  top: 0.45rem;
+  opacity: 1;
+  position: relative;
   width: 1.75rem;
-  z-index: 2;
+  z-index: 1;
   box-shadow: 0 2px 8px rgb(0 0 0 / 28%);
 }
 
@@ -221,6 +297,44 @@ body.dark .reading-description {
   width: 0.95rem;
   height: 0.95rem;
   fill: currentColor;
+}
+
+.reading-youth {
+  align-items: center;
+  background: #2563eb !important;
+  border: 1px solid #fff;
+  box-sizing: border-box;
+  border-radius: 50%;
+  color: #fff !important;
+  display: flex;
+  height: 1.75rem;
+  justify-content: center;
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1;
+  opacity: 1;
+  position: relative;
+  width: 1.75rem;
+  z-index: 2;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 28%);
+}
+
+.reading-badges {
+  align-items: center;
+  display: flex;
+  gap: 0;
+  position: absolute;
+  right: 0.45rem;
+  top: 0.45rem;
+  z-index: 2;
+}
+
+.reading-badges > :not(:first-child) {
+  margin-left: -0.4375rem;
+}
+
+.reading-badges > :first-child {
+  z-index: 3;
 }
 
 /* Card details underneath cover */
@@ -384,31 +498,21 @@ body.dark .reading-modal-close-btn:hover {
   padding-right: 2.2rem;
 }
 
-.reading-favorite-pill {
-  display: inline-flex;
+.reading-modal-badges {
   align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.reading-modal-badge {
+  align-items: center;
+  display: inline-flex;
   gap: 0.35rem;
-  background: #f5b700;
-  color: #261a00;
   font-size: 0.76rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  padding: 0.2rem 0.6rem;
-  border-radius: 999px;
-  width: fit-content;
-}
-
-.reading-pill-icon {
-  display: flex;
-  align-items: center;
-}
-
-.reading-pill-icon svg,
-.reading-pill-icon .icon {
-  width: 0.8rem;
-  height: 0.8rem;
-  fill: currentColor;
 }
 
 .reading-modal-title {
@@ -492,7 +596,12 @@ body.dark .reading-modal-notes {
 
 /* Modal action links */
 .reading-modal-actions {
+  align-items: center;
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0.3rem;
   margin-top: 0.4rem;
+  white-space: nowrap;
 }
 
 .reading-modal-goodreads-link {
@@ -518,10 +627,15 @@ body.dark .reading-modal-notes {
 }
 
 .reading-modal-goodreads-icon svg,
-.reading-modal-goodreads-icon .icon {
+.reading-modal-goodreads-icon .icon,
+.reading-modal-goodreads-icon img {
   display: block;
   height: 1em;
   width: 1em;
+}
+
+.reading-modal-hardcover-icon svg {
+  width: 0.75em;
 }
 
 :root[class~="dark"] .reading-modal-notes-heading,
