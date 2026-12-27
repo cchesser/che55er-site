@@ -311,6 +311,15 @@ years:
     favorite: false
     storygraph_id: c7410394-dc00-4249-8ad3-bf98a718e1f4
     hardcover_id: thinking-in-bets
+  - title: Treasure Island
+    author: Robert Louis Stevenson
+    isbn: '9783965082175'
+    goodreads_id: 295
+    cover_url: https://production-img.hardcover.app/enlarge?height=417&type=webp&url=https%3A%2F%2Fassets.hardcover.app%2Fedition%2F14503652%2Fb6355bd8-dc95-40bd-8da7-15fd2d3de1de.jpg&width=270
+    storygraph_id: 915de708-fa2c-4d44-9d89-b59ac7388aec
+    hardcover_id: treasure-island
+    favorite: false
+    youth: true
   - title: The Ruthless Elimination of Hurry
     author: John Mark Comer
     isbn: '9780593216248'
