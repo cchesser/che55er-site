@@ -89,6 +89,23 @@ But changing information isn't necessarily enough when the incentives and goals 
 
 Something that seems incredibly simple can actually expose a much deeper systems problem. The difficulty isn't understanding the concept. The difficulty is getting individual behavior aligned with the goal of the overall system. And that's something we see constantly in software systems as well. Organizations can create incentives that encourage behaviors that make sense for an individual group but work against the larger system. Later in the talk we highlight the different leverage points, and then hit on how changing goals in the system can be one of th hardest things to change (like with the zipper merge).
 
+## Photos
+
+Here are some of the photos the conference shared with me after the event - which was very kind!
+
+{{< gallery >}}
+  <img src="photos/kcdc-jvm-1.jpeg" class="grid-w33" />
+  <img src="photos/kcdc-jvm-2.jpeg" class="grid-w33" />
+  <img src="photos/kcdc-jvm-3.jpeg" class="grid-w66" />
+  <img src="photos/kcdc-jvm-4.jpeg" class="grid-w66" />
+  <img src="photos/kcdc-jvm-5.jpeg" class="grid-w33" />
+  <img src="photos/kcdc-jvm-6.jpeg" class="grid-w33" />
+  <img src="photos/kcdc-systems-1.jpeg" class="grid-w66" />
+  <img src="photos/kcdc-systems-2.jpeg" class="grid-w33" />
+  <img src="photos/kcdc-systems-3.jpeg" class="grid-w33" />
+  <img src="photos/kcdc-systems-4.jpeg" class="grid-w33" />
+{{< /gallery >}}
+
 ## Conclusion
 
 Overall, it was another great year at the Kansas City Developer Conference. I hope some of these notes may help you, and I look forward to KCDC in 2027!

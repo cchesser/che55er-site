@@ -14,7 +14,7 @@ disableImageOptimization = true
 disableTextInHeader = false
 
 [header]
-  layout = "basic" # valid options: basic, fixed, fixed-fill, fixed-gradient, fixed-fill-blur
+  layout = "floating" # valid options: basic, fixed, fixed-fill, fixed-gradient, fixed-fill-blur, floating
 
 [footer]
   showMenu = true
@@ -55,6 +55,7 @@ disableTextInHeader = false
   showPagination = true
   invertPagination = false
   showReadingTime = true
+  showReadingProgress = true
   showTableOfContents = true
   # showRelatedContent = false
   # relatedContentLimit = 3
